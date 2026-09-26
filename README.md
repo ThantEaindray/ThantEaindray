@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I’m Thant
 
-<!--
-**ThantEaindray/ThantEaindray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Year 2 Information Technology student at Singapore Polytechnic,
+specialising in Cybersecurity and pursuing software development.
 
-Here are some ideas to get you started:
+I’m seeking a year-long software development internship.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical interests
+Full-stack web development, backend APIs, databases and automated testing.
+
+## Technologies I have used
+JavaScript, Python, HTML, CSS, Node.js, Express.js,
+PostgreSQL, MySQL, Git and GitHub.
+
+## Beyond coursework
+I serve as a Publicity Department Subcommittee Member of Gryphons,
+Singapore Polytechnic’s cybersecurity student interest group.
