@@ -5,8 +5,8 @@ Year 2 Information Technology student at Singapore Polytechnic (Cybersecurity sp
 🌐 **Portfolio:** [thanteaindray.github.io](https://thanteaindray.github.io)
 
 ## Projects
-- **GitMart** – team marketplace (team of 4, I was team leader): JWT auth, listing APIs, and reservations using PostgreSQL transactions and row locking, with Jest and Playwright tests.
-- **Magical Academia** – gamified wellness platform with bcrypt and JWT authentication (Node.js, Express.js, MySQL).
+- **[GitMart](https://github.com/ThantEaindray/GitMart)** – team marketplace (team of 4, I was team leader): JWT auth, listing APIs, and reservations using PostgreSQL transactions and row locking, with Jest and Playwright tests.
+- **[Magical Academia](https://github.com/ThantEaindray/MagicalAcademia)** – gamified wellness platform with bcrypt and JWT authentication (Node.js, Express.js, MySQL).
 - **[HDB Resale Price Analysis](https://github.com/ThantEaindray/HDB-Resale-Price-Analysis)** – pandas analysis of four data.gov.sg datasets (236,000+ rows).
 
 ## Technologies
